@@ -32,7 +32,7 @@ Bilingual Arabic/English app with a Risk × Reliability × Time framework. Start
 **[Preeclampsia Risk Prediction](https://github.com/DanaMounayer/CS4082-Machine-Learning/tree/main/project)**
 8 ML models across 3 clinical datasets, stress-tested under imbalance, label noise and drift. AUC 0.951.
 
-**[Resilient Heart-Disease Pipeline](https://github.com/DanaMounayer/CS4074-Big-Data-Analytics-Project)**
+**[Resilient Heart-Disease Pipeline](https://github.com/DanaMounayer/CS4074-Big-Data-Analytics/tree/main/project)**
 Apache Spark and Kafka pipeline across 3 simulated hospitals with federated learning. 84.85% accuracy.
 
 **[AI Smart Recycling Bin](https://github.com/DanaMounayer/CS3081-Artificial-Intelligence-Project)**
