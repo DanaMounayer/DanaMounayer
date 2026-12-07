@@ -29,7 +29,7 @@ GPA 3.87 · President's List 2025–2026 · Dean's List 2023–2024, 2024–2025
 **[Badira: Preeclampsia Early-Awareness App](https://badira-ai.netlify.app/)**
 Bilingual Arabic/English app with a Risk × Reliability × Time framework. StartSmart Saudi University Challenge: qualified for the next stage.
 
-**[Preeclampsia Risk Prediction](https://github.com/DanaMounayer/CS4082-Machine-Learning-Project)**
+**[Preeclampsia Risk Prediction](https://github.com/DanaMounayer/CS4082-Machine-Learning/tree/main/project)**
 8 ML models across 3 clinical datasets, stress-tested under imbalance, label noise and drift. AUC 0.951.
 
 **[Resilient Heart-Disease Pipeline](https://github.com/DanaMounayer/CS4074-Big-Data-Analytics-Project)**
