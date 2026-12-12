@@ -2,7 +2,7 @@
 
 **Aspiring AI Engineer · BSc Artificial Intelligence, Effat University (2023–2027)**
 
-I build machine learning, deep learning and NLP systems, mostly for healthcare, and I like turning raw data into AI that holds up in the real world.
+I work on machine learning, deep learning and NLP, with a focus on healthcare AI and predictive systems.
 
 **Open to AI / ML internships** in Jeddah, hybrid or remote.
 
@@ -10,10 +10,10 @@ I build machine learning, deep learning and NLP systems, mostly for healthcare, 
 
 ### Highlights
 
-* 🏆 Best Poster, 23rd International Learning and Technology Conference (Effat University & IEEE Western Saudi Arabia Section, Apr 2026)
-* 🚀 StartSmart Saudi University Challenge finalist with Badira (Nov 2026)
-* 🎓 GPA 3.87 · President's List 2025–26 · Dean's List 2023–24, 2024–25
-* 🧠 KAUST Academy AI Specialization, 2026–27
+* Best Poster, 23rd International Learning and Technology Conference (Effat University & IEEE Western Saudi Arabia Section, Apr 2026)
+* StartSmart Saudi University Challenge finalist with Badira (Nov 2026)
+* GPA 3.87 · President's List 2025–26 · Dean's List 2023–24, 2024–25
+* KAUST Academy AI Specialization, 2026–27
 
 ### Selected projects
 
