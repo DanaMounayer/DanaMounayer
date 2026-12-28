@@ -11,9 +11,9 @@ I work on machine learning, deep learning and NLP, with a focus on healthcare AI
 ### Highlights
 
 * Best Poster, 23rd International Learning and Technology Conference (Effat University & IEEE Western Saudi Arabia Section, Apr 2026)
+* Effat AI Clinic for Industry: exhibited Badira and LABEEB to industry guests (Effat Center for AI, Dec 2026)
 * StartSmart Saudi University Challenge finalist with Badira (Nov 2026)
 * GPA 3.87 · President's List 2025–26 · Dean's List 2023–24, 2024–25
-* KAUST Academy AI Specialization, 2026–27
 
 ### Selected projects
 
