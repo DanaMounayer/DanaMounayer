@@ -25,7 +25,7 @@ Built around Risk × Reliability × Time: how likely a complication is, how far 
 Predicts reverse-osmosis freshwater output with a small distilled LSTM that hands off to a larger one only when MC Dropout says it is unsure.
 
 **Wearable Seizure Monitoring**
-Wearable EEG, heart-rate and motion sensors feed real-time seizure detection with caregiver alerts in under 5 seconds. Won Best Poster at ILTC 2026.
+Wearable EEG, heart-rate and motion sensors feed real-time seizure detection with caregiver alerts, designed to alert in under 5 seconds. Won Best Poster at ILTC 2026.
 
 **[Preeclampsia Risk Prediction](https://github.com/DanaMounayer/CS4082-Machine-Learning/tree/main/project)**
 Eight classifiers on three clinical datasets, stress-tested under imbalance, label noise and drift. AUC 0.951.
