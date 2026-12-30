@@ -1,6 +1,6 @@
 # Dana Al Mounayer
 
-**Aspiring AI Engineer · BSc Artificial Intelligence, Effat University (2023–2027)**
+**Aspiring AI Engineer · BSc Computer Science, specialized in Artificial Intelligence, Effat University (2023–2027)**
 
 I work on machine learning, deep learning and NLP, with a focus on healthcare AI and predictive systems.
 
